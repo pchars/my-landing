@@ -23,6 +23,7 @@
     "education": { "en": "Education", "ru": "Образование" },
     "certificates": { "en": "Certificates", "ru": "Сертификаты" },
     "publications": { "en": "Publications", "ru": "Публикации" },
+    "projects": { "en": "Side project", "ru": "Свой проект" },
     "contact": { "en": "Contact", "ru": "Контакты" }
   },
   "lang_switch": {
@@ -63,16 +64,21 @@
   },
   "education": {
     "heading": { "en": "Education", "ru": "Образование" },
-    "languages": { "en": "Languages", "ru": "Языки" },
-    "volunteering": { "en": "Volunteering", "ru": "Волонтёрство" }
+    "languages": { "en": "Languages", "ru": "Языки" }
   },
   "publications": {
     "heading": { "en": "Publications", "ru": "Публикации" },
     "lead": {
       "en": "University research on wireless and web security, published in Russian.",
       "ru": "Университетские исследования по безопасности беспроводных сетей и веб-приложений."
-    },
-    "project": { "en": "Side project", "ru": "Свой проект" }
+    }
+  },
+  "projects": {
+    "heading": { "en": "Side project", "ru": "Свой проект" },
+    "lead": {
+      "en": "Something I built on my own, outside of work.",
+      "ru": "Сделано мной самостоятельно, вне работы."
+    }
   },
   "certificates": {
     "heading": { "en": "Certificates", "ru": "Сертификаты" },
@@ -109,8 +115,7 @@
     "languages": { "en": "Languages", "ru": "Знание языков" },
     "certificates": { "en": "Certificates", "ru": "Сертификаты" },
     "publications": { "en": "Publications", "ru": "Публикации" },
-    "projects": { "en": "Projects", "ru": "Проекты" },
-    "volunteering": { "en": "Volunteering", "ru": "Волонтёрство" }
+    "projects": { "en": "Projects", "ru": "Проекты" }
   },
   "not_found": {
     "title": "Page not found — Alexander Geraskin",

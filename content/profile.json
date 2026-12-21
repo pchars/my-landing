@@ -26,20 +26,16 @@
   },
   "stats": [
     {
-      "value": "2017",
-      "label": { "en": "the year I started in QA", "ru": "год, когда я пришёл в QA" }
-    },
-    {
-      "value": "12",
-      "label": { "en": "people in the largest team I led", "ru": "человек в самой большой команде" }
+      "value": "{years_qa}+",
+      "label": { "en": "years in QA, since 2017", "ru": "лет в QA, с 2017 года" }
     },
     {
       "value": "3+",
-      "label": { "en": "years leading QA teams and projects", "ru": "года руководства QA-командами и проектами" }
+      "label": { "en": "years managing QA teams and projects", "ru": "года управления QA-командами и проектами" }
     },
     {
-      "value": "30%",
-      "label": { "en": "shorter onboarding for new team members", "ru": "короче онбординг новых людей в команде" }
+      "value": "12",
+      "label": { "en": "people in the largest team I managed", "ru": "человек в самой большой команде" }
     }
   ],
   "experience": [
@@ -292,10 +288,6 @@
       "level": { "en": "professional working proficiency", "ru": "профессиональный рабочий" }
     }
   ],
-  "volunteering": {
-    "en": "Blood donor at the blood donation centre in Saratov.",
-    "ru": "Донор крови в саратовском центре переливания."
-  },
   "certificates": [
     {
       "name": "Programming with Google Go",

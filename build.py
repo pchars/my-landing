@@ -299,6 +299,18 @@ def json_ld(profile: dict, ui: dict, other_name: str, site_url: str, lang: str) 
     return text.replace("</", "<\\/")
 
 
+QA_START = (2017, 10)  # first job in QA
+
+
+def years_in_qa(today: dt.date | None = None) -> int:
+    """Full years since the first QA job, so the number on the page grows by itself on rebuild."""
+    today = today or dt.date.today()
+    years = today.year - QA_START[0]
+    if (today.month, today.day) < (QA_START[1], 1):
+        years -= 1
+    return years
+
+
 def cv_url(lang: str) -> str:
     """The PDF keeps its name, so a hash in the query makes browsers fetch a changed file."""
     path = SRC / "static" / CV_FILES[lang]
@@ -320,6 +332,8 @@ def page_context(profile_all: dict, ui_all: dict, site_url: str, lang: str) -> d
         item["date_label"] = format_date(item["date"], lang)
     for group in profile["skills"]:
         group["items_text"] = " · ".join(group["items"])
+    for stat in profile["stats"]:
+        stat["value"] = stat["value"].replace("{years_qa}", str(years_in_qa()))
 
     return {
         "lang": lang,

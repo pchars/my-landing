@@ -52,6 +52,7 @@
         <a href="#education">{{ui.nav.education}}</a>
         <a href="#certificates">{{ui.nav.certificates}}</a>
         <a href="#publications">{{ui.nav.publications}}</a>
+        <a href="#projects">{{ui.nav.projects}}</a>
         <a href="#contact">{{ui.nav.contact}}</a>
       </nav>
       <div class="lang" role="group" aria-label="{{ui.lang_switch.group_label}}">
@@ -183,8 +184,6 @@
             <li><strong>{{name}}</strong> · {{level}}</li>
             {{/p.languages}}
           </ul>
-          <h3>{{ui.education.volunteering}}</h3>
-          <p>{{p.volunteering}}</p>
         </div>
       </div>
     </section>
@@ -212,23 +211,30 @@
         <h2>{{ui.publications.heading}}</h2>
         <p class="lead">{{ui.publications.lead}}</p>
       </header>
-      <div class="columns">
-        <ul class="papers">
-          {{#p.publications}}
-          <li class="paper">
-            <a href="{{url}}" target="_blank" rel="noopener">{{title}}</a>
-            <p>{{venue}} · <time datetime="{{date}}">{{date_label}}</time></p>
-          </li>
-          {{/p.publications}}
-        </ul>
-        <div class="extras">
-          <h3>{{ui.publications.project}}</h3>
-          {{#p.projects}}
-          <p><a href="{{url}}" target="_blank" rel="noopener"><strong>{{name}}</strong></a> · {{stack}}</p>
+      <ul class="papers">
+        {{#p.publications}}
+        <li class="paper">
+          <a href="{{url}}" target="_blank" rel="noopener">{{title}}</a>
+          <p>{{venue}} · <time datetime="{{date}}">{{date_label}}</time></p>
+        </li>
+        {{/p.publications}}
+      </ul>
+    </section>
+
+    <section class="section wrap" id="projects">
+      <header class="section__head">
+        <h2>{{ui.projects.heading}}</h2>
+        <p class="lead">{{ui.projects.lead}}</p>
+      </header>
+      <ul class="projects">
+        {{#p.projects}}
+        <li class="project">
+          <h3><a href="{{url}}" target="_blank" rel="noopener">{{name}}</a></h3>
           <p>{{description}}</p>
-          {{/p.projects}}
-        </div>
-      </div>
+          <p class="project__stack">{{stack}}</p>
+        </li>
+        {{/p.projects}}
+      </ul>
     </section>
   </main>
 
