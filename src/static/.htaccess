@@ -22,6 +22,11 @@ ErrorDocument 404 /404.html
   <FilesMatch "\.[0-9a-f]{10}\.(min\.)?(css|js|svg|webp|woff2)$">
     Header set Cache-Control "public, max-age=31536000, immutable"
   </FilesMatch>
+
+  # The resumes keep their names when regenerated: let browsers recheck within an hour.
+  <FilesMatch "\.pdf$">
+    Header set Cache-Control "public, max-age=3600"
+  </FilesMatch>
 </IfModule>
 
 <IfModule mod_mime.c>

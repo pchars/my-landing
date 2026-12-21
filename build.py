@@ -299,6 +299,13 @@ def json_ld(profile: dict, ui: dict, other_name: str, site_url: str, lang: str) 
     return text.replace("</", "<\\/")
 
 
+def cv_url(lang: str) -> str:
+    """The PDF keeps its name, so a hash in the query makes browsers fetch a changed file."""
+    path = SRC / "static" / CV_FILES[lang]
+    version = content_hash(path.read_bytes()) if path.exists() else "missing"
+    return f"/{CV_FILES[lang]}?v={version}"
+
+
 def page_context(profile_all: dict, ui_all: dict, site_url: str, lang: str) -> dict:
     profile = localize(copy.deepcopy(profile_all), lang)
     ui = localize(copy.deepcopy(ui_all), lang)
@@ -319,7 +326,7 @@ def page_context(profile_all: dict, ui_all: dict, site_url: str, lang: str) -> d
         "site_url": site_url,
         "page_url": page_url(site_url, lang),
         "page_path": LANG_PATHS[lang],
-        "cv_url": f"/{CV_FILES[lang]}",
+        "cv_url": cv_url(lang),
         "url_en": page_url(site_url, "en"),
         "url_ru": page_url(site_url, "ru"),
         "og_locale": OG_LOCALES[lang],
