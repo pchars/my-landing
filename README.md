@@ -1,0 +1,91 @@
+# my-landing
+
+Сайт-визитка Александра Гераськина на двух языках: английский в корне сайта, русский в `/ru/`. Статические страницы собираются одним скриптом на Python, без зависимостей.
+
+## Сборка
+
+Нужен Python 3.9 или новее.
+
+```bash
+python build.py
+python -m http.server 8000 --directory dist
+```
+
+Сайт откроется на `http://localhost:8000`. Каталог `dist/` пересоздаётся при каждой сборке и в репозиторий не попадает.
+
+Адрес сайта нужен для canonical, hreflang, Open Graph, `robots.txt` и `sitemap.xml`. Он берётся из `site_url` в `content/profile.json`; для разовой сборки его можно переопределить:
+
+```bash
+python build.py --site-url https://example.com
+```
+
+## Где что менять
+
+| Что | Файл |
+| --- | --- |
+| Опыт, навыки, сертификаты, контакты | `content/profile.json` |
+| Заголовки разделов, title и description | `content/ui.json` |
+| Разметка страницы и страницы 404 | `src/templates/` |
+| Стили, включая печатную версию | `src/css/site.css` |
+| Переключение языка, появление блоков, печать | `src/js/site.js` |
+| Заголовки ответа сервера | `src/static/_headers` |
+
+Текст на двух языках записан рядом: `{ "en": "...", "ru": "..." }`. Строка без перевода показывается одинаково в обеих версиях.
+
+Telegram появится в шапке, в контактах и в разметке Schema.org, когда в `content/profile.json` заполнены оба поля:
+
+```json
+"telegram": "https://t.me/username",
+"telegram_label": "t.me/username"
+```
+
+Сборка остановится с ошибкой, если title выйдет за 30–65 символов, description за 70–160, на странице окажется не один H1 или у картинки не будет `alt`, `width` и `height`.
+
+## Изображения
+
+Фото лежит в `src/assets/img/` в WebP двух размеров: 320 и 512 пикселей. Картинка для превью ссылки `og.webp` (1200×630) снята со страницы `tools/og.html`: откройте её в браузере и сохраните снимок в этом размере, если поменяете имя или подпись.
+
+## Публикация
+
+Сайт должен лежать в корне домена: ссылки на файлы идут от `/assets/`, а `robots.txt` и `sitemap.xml` ищутся в корне.
+
+Cloudflare Pages и Netlify: команда сборки `python build.py`, каталог публикации `dist`. Файл `_headers` они читают сами.
+
+На своём сервере те же заголовки задаются в его конфигурации. Фрагмент для Nginx, без путей к сертификату:
+
+```nginx
+server {
+    listen 443 ssl http2;
+    server_name example.com;
+    root /var/www/my-landing/dist;
+    error_page 404 /404.html;
+
+    gzip on;
+    gzip_types text/css text/javascript image/svg+xml application/xml text/plain;
+
+    add_header Strict-Transport-Security "max-age=31536000" always;
+    add_header Content-Security-Policy "default-src 'none'; style-src 'self'; script-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'" always;
+    add_header X-Frame-Options "DENY" always;
+    add_header X-Content-Type-Options "nosniff" always;
+    add_header Referrer-Policy "strict-origin-when-cross-origin" always;
+
+    location /assets/ {
+        add_header Cache-Control "public, max-age=31536000, immutable" always;
+        add_header X-Content-Type-Options "nosniff" always;
+    }
+}
+```
+
+Имена файлов в `/assets/` содержат хеш содержимого, поэтому год кеша безопасен: после правки файл получает новое имя.
+
+GitHub Pages не подходит, если нужен максимальный балл: там нельзя задать свои заголовки, а статика кешируется на десять минут.
+
+## Проверка в seo-analyzer
+
+Обе страницы проходят все 39 проверок [seo-analyzer](https://github.com/pchars/seo-analyzer), когда сайт отдаётся по HTTPS и HTTP/2 с заголовками из `_headers`. Так было проверено на локальном сервере; на настоящем хостинге результат нужно перепроверить. От хостинга, а не от кода, зависят восемь проверок: HTTPS, версия TLS, HSTS, HTTP/2, заголовки безопасности, кеш статики, сжатие и время ответа.
+
+Политика CSP запрещает встроенные стили и скрипты. Атрибут `style` и `<script>` с кодом внутри страницы работать не будут: стили пишутся в `site.css`, скрипты в `site.js`.
+
+## Шрифт
+
+Manrope, лицензия SIL Open Font License 1.1. Файлы лежат в `src/assets/fonts/`.

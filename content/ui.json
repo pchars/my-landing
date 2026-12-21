@@ -1,0 +1,107 @@
+{
+  "meta": {
+    "title": {
+      "en": "Alexander Geraskin — QA Automation Engineer in Fintech",
+      "ru": "Александр Гераськин — QA-инженер по автоматизации, финтех"
+    },
+    "description": {
+      "en": "QA Automation Engineer at Banco Plata. Since 2017 I test exchange, trading and banking platforms: test automation, performance testing, QA team leadership.",
+      "ru": "QA Automation Engineer в Banco Plata. С 2017 года тестирую биржевые, торговые и банковские платформы: автоматизация, нагрузочные тесты, руководство QA."
+    },
+    "og_image_alt": {
+      "en": "Alexander Geraskin, QA Automation Engineer",
+      "ru": "Александр Гераськин, QA Automation Engineer"
+    },
+    "job_title": { "en": "QA Automation Engineer", "ru": "QA Automation Engineer" }
+  },
+  "skip": { "en": "Skip to content", "ru": "Перейти к содержимому" },
+  "nav_label": { "en": "Sections", "ru": "Разделы" },
+  "nav": {
+    "experience": { "en": "Experience", "ru": "Опыт" },
+    "skills": { "en": "Skills", "ru": "Навыки" },
+    "recommendations": { "en": "Recommendations", "ru": "Рекомендации" },
+    "education": { "en": "Education", "ru": "Образование" },
+    "certificates": { "en": "Certificates", "ru": "Сертификаты" },
+    "publications": { "en": "Publications", "ru": "Публикации" },
+    "contact": { "en": "Contact", "ru": "Контакты" }
+  },
+  "lang_switch": {
+    "group_label": { "en": "Language", "ru": "Язык" },
+    "to_en": { "en": "English version", "ru": "Английская версия" },
+    "to_ru": { "en": "Russian version", "ru": "Русская версия" }
+  },
+  "hero": {
+    "at": { "en": "at", "ru": "в" },
+    "photo_alt": { "en": "Portrait of Alexander Geraskin", "ru": "Портрет Александра Гераськина" },
+    "email_cta": { "en": "Write to me", "ru": "Написать мне" },
+    "print_cta": { "en": "Save as PDF", "ru": "Сохранить в PDF" },
+    "stats_label": { "en": "Key numbers", "ru": "Ключевые цифры" }
+  },
+  "experience": {
+    "heading": { "en": "Experience", "ru": "Опыт" },
+    "lead": {
+      "en": "Fintech quality assurance since 2017, from trade reporting to exchange cores.",
+      "ru": "Обеспечение качества финтех-систем с 2017 года: от отчётности по сделкам до ядра биржи."
+    },
+    "present": { "en": "Present", "ru": "наст. время" }
+  },
+  "skills": {
+    "heading": { "en": "Skills", "ru": "Навыки" },
+    "lead": {
+      "en": "What I use to find problems before the market does.",
+      "ru": "Чем я нахожу проблемы раньше, чем их найдёт рынок."
+    }
+  },
+  "recommendations": {
+    "heading": { "en": "Recommendations", "ru": "Рекомендации" },
+    "lead": {
+      "en": "What clients say about working with me.",
+      "ru": "Что говорят клиенты о работе со мной."
+    },
+    "note": { "en": "", "ru": "Перевод с английского." },
+    "source": { "en": "Originals on LinkedIn", "ru": "Оригиналы в LinkedIn" }
+  },
+  "education": {
+    "heading": { "en": "Education", "ru": "Образование" },
+    "languages": { "en": "Languages", "ru": "Языки" },
+    "volunteering": { "en": "Volunteering", "ru": "Волонтёрство" }
+  },
+  "publications": {
+    "heading": { "en": "Publications", "ru": "Публикации" },
+    "lead": {
+      "en": "University research on wireless and web security, published in Russian.",
+      "ru": "Университетские исследования по безопасности беспроводных сетей и веб-приложений."
+    },
+    "project": { "en": "Side project", "ru": "Свой проект" }
+  },
+  "certificates": {
+    "heading": { "en": "Certificates", "ru": "Сертификаты" },
+    "lead": {
+      "en": "Twenty courses and certifications, newest first. Each links to the credential.",
+      "ru": "Двадцать курсов и сертификаций, сначала новые. Каждая строка ведёт на подтверждение."
+    }
+  },
+  "contact": {
+    "heading": { "en": "Contact", "ru": "Контакты" },
+    "lead": {
+      "en": "Email is the fastest way to reach me.",
+      "ru": "Быстрее всего я отвечаю на почту."
+    },
+    "email": { "en": "Email", "ru": "Почта" },
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "telegram": "Telegram"
+  },
+  "footer": {
+    "top": { "en": "Back to top", "ru": "Наверх" },
+    "source": { "en": "Source on GitHub", "ru": "Исходники на GitHub" }
+  },
+  "not_found": {
+    "title": "Page not found — Alexander Geraskin",
+    "heading": "404",
+    "line_en": "This page does not exist. The test for it would fail too.",
+    "line_ru": "Такой страницы нет. Тест на неё тоже бы упал.",
+    "home_en": "Go to the home page",
+    "home_ru": "На главную (русская версия)"
+  }
+}

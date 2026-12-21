@@ -1,0 +1,110 @@
+<!doctype html>
+<!-- Source of the link preview image (src/assets/img/og.webp).
+     Open this file in a browser and capture the page at 1200 x 630. -->
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Link preview image</title>
+  <style>
+    @font-face {
+      font-family: "Manrope";
+      font-weight: 200 800;
+      src: url("../src/assets/fonts/manrope-latin.woff2") format("woff2");
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      position: relative;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 340px;
+      gap: 72px;
+      align-items: center;
+      width: 1200px;
+      height: 630px;
+      margin: 0;
+      padding: 72px 96px 72px 80px;
+      overflow: hidden;
+      background: #f4f1e8;
+      color: #14181b;
+      font-family: "Manrope", system-ui, sans-serif;
+    }
+
+    body::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(#d8d2c3 1px, transparent 1px), linear-gradient(90deg, #d8d2c3 1px, transparent 1px);
+      background-size: 56px 56px;
+      opacity: 0.55;
+      mask-image: radial-gradient(ellipse 70% 90% at 90% 0%, #000 0%, transparent 72%);
+    }
+
+    .text { position: relative; }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin: 0 0 28px;
+      color: #566068;
+      font: 500 22px/1.3 ui-monospace, "Cascadia Mono", Consolas, monospace;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .dot {
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #0a6847;
+      box-shadow: 0 0 0 6px #dfece4;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 112px;
+      font-weight: 800;
+      line-height: 0.95;
+      letter-spacing: -0.04em;
+    }
+
+    .tagline {
+      margin: 36px 0 0;
+      max-width: 560px;
+      color: #0a6847;
+      font-size: 34px;
+      font-weight: 600;
+      line-height: 1.25;
+      letter-spacing: -0.01em;
+    }
+
+    .photo { position: relative; width: 340px; height: 340px; }
+
+    .photo::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      border: 2px solid #0a6847;
+      border-radius: 44px;
+      transform: translate(18px, 18px);
+    }
+
+    .photo img {
+      position: relative;
+      display: block;
+      width: 100%;
+      height: 100%;
+      border-radius: 44px;
+    }
+  </style>
+</head>
+<body>
+  <div class="text">
+    <p class="eyebrow"><span class="dot"></span>QA Automation Engineer · Fintech</p>
+    <h1>Alexander<br>Geraskin</h1>
+    <p class="tagline">I make sure financial systems hold up under pressure.</p>
+  </div>
+  <div class="photo"><img src="../src/assets/img/photo-512.webp" alt=""></div>
+</body>
+</html>

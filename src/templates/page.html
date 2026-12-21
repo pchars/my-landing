@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ui.meta.title}}</title>
+  <meta name="description" content="{{ui.meta.description}}">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="{{p.name}}">
+  <meta name="theme-color" content="#f4f1e8">
+  <link rel="canonical" href="{{page_url}}">
+  <link rel="alternate" hreflang="en" href="{{url_en}}">
+  <link rel="alternate" hreflang="ru" href="{{url_ru}}">
+  <link rel="alternate" hreflang="x-default" href="{{url_en}}">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/manrope-latin.woff2" as="font" type="font/woff2" crossorigin>
+  {{#is_ru}}
+  <link rel="preload" href="/assets/manrope-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+  {{/is_ru}}
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+  <meta property="og:type" content="profile">
+  <meta property="og:site_name" content="{{p.name}}">
+  <meta property="og:title" content="{{ui.meta.title}}">
+  <meta property="og:description" content="{{ui.meta.description}}">
+  <meta property="og:url" content="{{page_url}}">
+  <meta property="og:image" content="{{site_url}}/assets/og.webp">
+  <meta property="og:image:type" content="image/webp">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="{{ui.meta.og_image_alt}}">
+  <meta property="og:locale" content="{{og_locale}}">
+  <meta property="og:locale:alternate" content="{{og_locale_alt}}">
+  <meta property="profile:first_name" content="{{p.given_name}}">
+  <meta property="profile:last_name" content="{{p.family_name}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{{{json_ld}}}</script>
+</head>
+<body>
+  <a class="skip" href="#main">{{ui.skip}}</a>
+
+  <header class="top">
+    <div class="wrap top__in">
+      <a class="brand" href="#main">
+        <span class="brand__mark" aria-hidden="true">AG</span>
+        <span class="brand__name">{{p.name}}</span>
+      </a>
+      <nav class="nav" aria-label="{{ui.nav_label}}">
+        <a href="#experience">{{ui.nav.experience}}</a>
+        <a href="#skills">{{ui.nav.skills}}</a>
+        <a href="#recommendations">{{ui.nav.recommendations}}</a>
+        <a href="#education">{{ui.nav.education}}</a>
+        <a href="#certificates">{{ui.nav.certificates}}</a>
+        <a href="#publications">{{ui.nav.publications}}</a>
+        <a href="#contact">{{ui.nav.contact}}</a>
+      </nav>
+      <div class="lang" role="group" aria-label="{{ui.lang_switch.group_label}}">
+        <a class="lang__item" href="/" hreflang="en" lang="en" title="{{ui.lang_switch.to_en}}" data-lang-switch{{#is_en}} aria-current="page"{{/is_en}}>EN</a>
+        <a class="lang__item" href="/ru/" hreflang="ru" lang="ru" title="{{ui.lang_switch.to_ru}}" data-lang-switch{{#is_ru}} aria-current="page"{{/is_ru}}>RU</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero wrap">
+      <div class="hero__text">
+        <p class="eyebrow"><span class="eyebrow__dot" aria-hidden="true"></span>{{p.role}} {{ui.hero.at}} {{p.company}} · {{p.location}}</p>
+        <h1 class="hero__name">{{p.name}}</h1>
+        <p class="hero__tagline">{{p.tagline}}</p>
+        <p class="hero__intro">{{p.intro}}</p>
+        <p class="print-only">{{p.contacts.email}} · {{p.contacts.linkedin_label}} · {{p.contacts.github_label}}{{#p.contacts.telegram}} · {{p.contacts.telegram_label}}{{/p.contacts.telegram}}</p>
+        <div class="actions">
+          <a class="btn btn--primary" href="mailto:{{p.contacts.email}}">{{ui.hero.email_cta}}</a>
+          <a class="btn" href="{{p.contacts.linkedin}}" rel="me noopener">{{ui.contact.linkedin}}</a>
+          <a class="btn" href="{{p.contacts.github}}" rel="me noopener">{{ui.contact.github}}</a>
+          {{#p.contacts.telegram}}
+          <a class="btn" href="{{p.contacts.telegram}}" rel="me noopener">{{ui.contact.telegram}}</a>
+          {{/p.contacts.telegram}}
+          <button class="btn btn--quiet" type="button" data-print>{{ui.hero.print_cta}}</button>
+        </div>
+      </div>
+      <div class="hero__photo">
+        <img src="/assets/photo-320.webp" srcset="/assets/photo-320.webp 320w, /assets/photo-512.webp 512w" sizes="(min-width: 900px) 300px, 132px" width="512" height="512" alt="{{ui.hero.photo_alt}}" fetchpriority="high" decoding="async">
+      </div>
+      <dl class="stats" aria-label="{{ui.hero.stats_label}}">
+        {{#p.stats}}
+        <div class="stat">
+          <dt>{{label}}</dt>
+          <dd>{{value}}</dd>
+        </div>
+        {{/p.stats}}
+      </dl>
+    </section>
+
+    <section class="section wrap" id="experience">
+      <header class="section__head">
+        <h2>{{ui.experience.heading}}</h2>
+        <p class="lead">{{ui.experience.lead}}</p>
+      </header>
+      <ol class="timeline">
+        {{#p.experience}}
+        <li class="job reveal{{^end}} job--current{{/end}}">
+          <p class="job__when">
+            <time datetime="{{start}}">{{start_label}}</time> —
+            {{#end}}<time datetime="{{end}}">{{end_label}}</time>{{/end}}{{^end}}{{ui.experience.present}}{{/end}}
+          </p>
+          <div class="job__body">
+            <h3 class="job__title">{{title}}</h3>
+            <p class="job__org"><strong>{{company}}</strong> · {{place}}</p>
+            {{#has_points}}
+            <ul class="job__points">
+              {{#points}}
+              <li>{{.}}</li>
+              {{/points}}
+            </ul>
+            {{/has_points}}
+            <ul class="tags">
+              {{#tags}}
+              <li>{{.}}</li>
+              {{/tags}}
+            </ul>
+          </div>
+        </li>
+        {{/p.experience}}
+      </ol>
+    </section>
+
+    <section class="section wrap" id="skills">
+      <header class="section__head">
+        <h2>{{ui.skills.heading}}</h2>
+        <p class="lead">{{ui.skills.lead}}</p>
+      </header>
+      <div class="skills">
+        {{#p.skills}}
+        <div class="skillset reveal">
+          <h3>{{group}}</h3>
+          <ul class="chips">
+            {{#items}}
+            <li>{{.}}</li>
+            {{/items}}
+          </ul>
+        </div>
+        {{/p.skills}}
+      </div>
+    </section>
+
+    <section class="section wrap" id="recommendations">
+      <header class="section__head">
+        <h2>{{ui.recommendations.heading}}</h2>
+        <p class="lead">{{ui.recommendations.lead}}</p>
+      </header>
+      <div class="quotes">
+        {{#p.recommendations}}
+        <figure class="quote reveal">
+          <blockquote>
+            <p>{{quote}}</p>
+          </blockquote>
+          <figcaption>
+            <span class="quote__author">{{author}}</span>
+            <span class="quote__role">{{author_title}}</span>
+            <span class="quote__meta">{{relation}} · <time datetime="{{date}}">{{date_label}}</time></span>
+          </figcaption>
+        </figure>
+        {{/p.recommendations}}
+      </div>
+      <p class="note">{{ui.recommendations.note}} <a href="{{p.recommendations_url}}" rel="noopener">{{ui.recommendations.source}}</a></p>
+    </section>
+
+    <section class="section wrap" id="education">
+      <header class="section__head">
+        <h2>{{ui.education.heading}}</h2>
+      </header>
+      <div class="columns">
+        <ul class="degrees">
+          {{#p.education}}
+          <li class="degree">
+            <p class="degree__years"><time datetime="{{start}}">{{start}}</time> — <time datetime="{{end}}">{{end}}</time></p>
+            <h3>{{degree}}</h3>
+            <p>{{school}}</p>
+          </li>
+          {{/p.education}}
+        </ul>
+        <div class="extras">
+          <h3>{{ui.education.languages}}</h3>
+          <ul class="plain">
+            {{#p.languages}}
+            <li><strong>{{name}}</strong> · {{level}}</li>
+            {{/p.languages}}
+          </ul>
+          <h3>{{ui.education.volunteering}}</h3>
+          <p>{{p.volunteering}}</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section wrap" id="certificates">
+      <header class="section__head">
+        <h2>{{ui.certificates.heading}}</h2>
+        <p class="lead">{{ui.certificates.lead}}</p>
+      </header>
+      <ul class="certs">
+        {{#p.certificates}}
+        <li>
+          <a class="cert" href="{{url}}" rel="noopener">
+            <span class="cert__name">{{name}}</span>
+            <span class="cert__issuer">{{issuer}}</span>
+            <time class="cert__date" datetime="{{date}}">{{date_label}}</time>
+          </a>
+        </li>
+        {{/p.certificates}}
+      </ul>
+    </section>
+
+    <section class="section wrap" id="publications">
+      <header class="section__head">
+        <h2>{{ui.publications.heading}}</h2>
+        <p class="lead">{{ui.publications.lead}}</p>
+      </header>
+      <div class="columns">
+        <ul class="papers">
+          {{#p.publications}}
+          <li class="paper">
+            <a href="{{url}}" rel="noopener">{{title}}</a>
+            <p>{{venue}} · <time datetime="{{date}}">{{date_label}}</time></p>
+          </li>
+          {{/p.publications}}
+        </ul>
+        <div class="extras">
+          <h3>{{ui.publications.project}}</h3>
+          {{#p.projects}}
+          <p><a href="{{url}}" rel="noopener"><strong>{{name}}</strong></a> · {{stack}}</p>
+          <p>{{description}}</p>
+          {{/p.projects}}
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="contact" id="contact">
+    <div class="wrap">
+      <h2>{{ui.contact.heading}}</h2>
+      <p class="lead">{{ui.contact.lead}}</p>
+      <ul class="links">
+        <li>
+          <span class="links__label">{{ui.contact.email}}</span>
+          <a href="mailto:{{p.contacts.email}}">{{p.contacts.email}}</a>
+        </li>
+        <li>
+          <span class="links__label">{{ui.contact.linkedin}}</span>
+          <a href="{{p.contacts.linkedin}}" rel="me noopener">{{p.contacts.linkedin_label}}</a>
+        </li>
+        <li>
+          <span class="links__label">{{ui.contact.github}}</span>
+          <a href="{{p.contacts.github}}" rel="me noopener">{{p.contacts.github_label}}</a>
+        </li>
+        {{#p.contacts.telegram}}
+        <li>
+          <span class="links__label">{{ui.contact.telegram}}</span>
+          <a href="{{p.contacts.telegram}}" rel="me noopener">{{p.contacts.telegram_label}}</a>
+        </li>
+        {{/p.contacts.telegram}}
+      </ul>
+      <div class="colophon">
+        <p>© {{year}} {{p.name}}</p>
+        <p><a href="{{p.repo_url}}" rel="noopener">{{ui.footer.source}}</a> · <a href="#main">{{ui.footer.top}}</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

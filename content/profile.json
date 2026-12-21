@@ -1,0 +1,468 @@
+{
+  "site_url": "https://alexander.gerask.in",
+  "name": { "en": "Alexander Geraskin", "ru": "Александр Гераськин" },
+  "given_name": { "en": "Alexander", "ru": "Александр" },
+  "family_name": { "en": "Geraskin", "ru": "Гераськин" },
+  "role": { "en": "QA Automation Engineer", "ru": "QA Automation Engineer" },
+  "company": "Banco Plata",
+  "location": { "en": "Serbia", "ru": "Сербия" },
+  "country_code": "RS",
+  "tagline": {
+    "en": "I make sure financial systems hold up under pressure.",
+    "ru": "Слежу за тем, чтобы финансовые системы выдерживали нагрузку."
+  },
+  "intro": {
+    "en": "Today I automate testing at Banco Plata. Before that I spent eight years at Exactpro testing exchange, trading and post-trade platforms, growing from junior engineer to leading QA teams of up to 12 people.",
+    "ru": "Сейчас автоматизирую тестирование в Banco Plata. До этого восемь лет в Exactpro тестировал биржевые, торговые и посттрейдинговые платформы и прошёл путь от младшего инженера до руководителя QA-команд до 12 человек."
+  },
+  "contacts": {
+    "email": "alexander.geraskin@gmail.com",
+    "linkedin": "https://www.linkedin.com/in/alexander-geraskin/",
+    "linkedin_label": "linkedin.com/in/alexander-geraskin",
+    "github": "https://github.com/pchars",
+    "github_label": "github.com/pchars",
+    "telegram": "",
+    "telegram_label": ""
+  },
+  "repo_url": "https://github.com/pchars/my-landing",
+  "stats": [
+    {
+      "value": "2017",
+      "label": { "en": "the year I started in QA", "ru": "год, когда я пришёл в QA" }
+    },
+    {
+      "value": "12",
+      "label": { "en": "people in the largest team I led", "ru": "человек в самой большой команде" }
+    },
+    {
+      "value": { "en": "3,000+", "ru": "3000+" },
+      "label": { "en": "test cases in one release suite", "ru": "тест-кейсов в одном релизном наборе" }
+    },
+    {
+      "value": { "en": "3 h → 45 min", "ru": "3 ч → 45 мин" },
+      "label": { "en": "test environment setup after automation", "ru": "подготовка окружения после автоматизации" }
+    }
+  ],
+  "experience": [
+    {
+      "title": "QA Automation Engineer",
+      "company": "Banco Plata",
+      "start": "2025-12",
+      "end": "",
+      "place": { "en": "Belgrade, Serbia · Remote", "ru": "Белград, Сербия · удалённо" },
+      "points": [],
+      "tags": ["Go", "Postman", "API Testing"]
+    },
+    {
+      "title": "QA Team Lead / Senior QA Engineer",
+      "company": "Exactpro",
+      "start": "2025-06",
+      "end": "2025-12",
+      "place": { "en": "Georgia · Remote", "ru": "Грузия · удалённо" },
+      "points": [
+        {
+          "en": "Owned end-to-end quality assurance of the high-performance MEMX exchange platform and US equity markets.",
+          "ru": "Отвечал за сквозное обеспечение качества высокопроизводительной биржевой платформы MEMX и рынка акций США."
+        },
+        {
+          "en": "Designed and built an AI-powered testing framework in Python and Bash covering functional, regression and smoke testing of critical trading-system components.",
+          "ru": "Спроектировал и разработал тестовый фреймворк с применением ИИ на Python и Bash: функциональные, регрессионные и smoke-тесты критичных компонентов торговой системы."
+        },
+        {
+          "en": "Led a team of two QA engineers.",
+          "ru": "Руководил командой из двух QA-инженеров."
+        }
+      ],
+      "tags": ["Python", "Bash"]
+    },
+    {
+      "title": "QA Team Lead / Project Manager",
+      "company": "Exactpro",
+      "start": "2022-08",
+      "end": "2025-05",
+      "place": { "en": "Tbilisi, Georgia · Hybrid", "ru": "Тбилиси, Грузия · гибрид" },
+      "points": [
+        {
+          "en": "Led QA teams of up to 12 specialists through the full testing lifecycle of mission-critical exchange, risk and surveillance platforms (MIT Exchange, Fundamental Interactions).",
+          "ru": "Руководил QA-командами до 12 специалистов на всём цикле тестирования критичных биржевых платформ, систем управления рисками и надзора (MIT Exchange, Fundamental Interactions)."
+        },
+        {
+          "en": "Defined scope, test strategy and resourcing; reported progress and risks to clients, product management and market operations to support release decisions.",
+          "ru": "Определял объём работ, тестовую стратегию и распределение ресурсов; отчитывался о прогрессе и рисках перед клиентами, продуктовым менеджментом и командами рыночных операций, на этих данных принимались решения о релизах."
+        },
+        {
+          "en": "Mentored, onboarded and reviewed team members, cutting onboarding time for new hires by 30%.",
+          "ru": "Наставлял и вводил в проект новых сотрудников, проводил оценку результатов; время адаптации новичков сократилось на 30%."
+        },
+        {
+          "en": "Introduced an AI-powered test automation framework (Python, Go) and Bash automation of routine tasks, raising test execution efficiency by 40%.",
+          "ru": "Внедрил фреймворк автоматизации тестирования с применением ИИ (Python, Go) и Bash-скрипты для рутинных задач: эффективность прогона тестов выросла на 40%."
+        },
+        {
+          "en": "Directed non-functional testing: automated performance suites and Oracle SQL scripts that exposed critical bottlenecks and improved stability under load.",
+          "ru": "Вёл нефункциональное тестирование: автоматизированные нагрузочные наборы и SQL-скрипты для Oracle выявили критичные узкие места и повысили стабильность системы под нагрузкой."
+        }
+      ],
+      "tags": ["Linux", "Python", "Go", "Oracle SQL"]
+    },
+    {
+      "title": "Senior QA Engineer",
+      "company": "Exactpro",
+      "start": "2022-01",
+      "end": "2023-11",
+      "place": { "en": "Tbilisi, Georgia · Hybrid", "ru": "Тбилиси, Грузия · гибрид" },
+      "points": [
+        {
+          "en": "Kept the core trading infrastructure stable: MIT Exchange, MIT Risk and MIT Surveillance.",
+          "ru": "Отвечал за качество и стабильность ядра торговой инфраструктуры: MIT Exchange, MIT Risk и MIT Surveillance."
+        },
+        {
+          "en": "Built a suite of automated load tests (Python, GitLab) for daily performance validation and analysed network traffic in Wireshark for bottlenecks, packet loss and latency.",
+          "ru": "Разработал набор автоматических нагрузочных тестов (Python, GitLab) для ежедневной проверки производительности; анализировал сетевой трафик в Wireshark: узкие места, потери пакетов, задержки."
+        },
+        {
+          "en": "Automated RHEL server maintenance and deployment in Bash: test environment setup went from about 3 hours to about 45 minutes.",
+          "ru": "Автоматизировал на Bash обслуживание и развёртывание серверов на RHEL: подготовка тестового окружения сократилась примерно с 3 часов до 45 минут."
+        },
+        {
+          "en": "Wrote a suite of 3,000+ test cases with full functional coverage of major releases and optimised Oracle SQL for data-integrity checks and test data generation.",
+          "ru": "Написал набор из 3000+ тест-кейсов с полным функциональным покрытием основных релизов; оптимизировал SQL-скрипты для Oracle: проверки целостности и генерация тестовых данных."
+        },
+        {
+          "en": "Mentored two junior QA engineers through code reviews of their automation scripts.",
+          "ru": "Наставлял двух младших QA-инженеров, проводил ревью кода их автотестов."
+        }
+      ],
+      "tags": ["Linux", "Bash", "Wireshark", "GitLab"]
+    },
+    {
+      "title": "Middle QA Engineer",
+      "company": "Exactpro Systems",
+      "start": "2020-03",
+      "end": "2022-01",
+      "place": { "en": "Saratov, Russia · Remote", "ru": "Саратов, Россия · удалённо" },
+      "points": [
+        {
+          "en": "Worked on-site at the client's headquarters in Zurich, running knowledge-transfer sessions and mentoring the client's QA team.",
+          "ru": "Работал на площадке клиента в Цюрихе: проводил сессии передачи знаний и обучал QA-команду клиента методологиям тестирования и внутренним инструментам."
+        },
+        {
+          "en": "Built from scratch a Python test automation framework for end-to-end validation of a DLT post-trading platform: environments managed through OpenShift CLI and Kubernetes, metrics collected from PostgreSQL and GraphQL APIs, latency and performance reports generated automatically.",
+          "ru": "С нуля разработал на Python фреймворк автоматизации для сквозной проверки посттрейдинговой DLT-платформы: управление окружениями через OpenShift CLI и Kubernetes, сбор метрик из PostgreSQL и GraphQL API, автоматические отчёты по задержкам и производительности."
+        },
+        {
+          "en": "Wrote automated performance, load and stability suites against the platform's non-functional requirements.",
+          "ru": "Написал автоматические наборы тестов производительности, нагрузки и стабильности под нефункциональные требования проекта."
+        }
+      ],
+      "tags": ["Python", "Kubernetes", "OpenShift", "PostgreSQL", "GraphQL"]
+    },
+    {
+      "title": "Junior QA Engineer",
+      "company": "Exactpro Systems",
+      "start": "2017-10",
+      "end": "2020-02",
+      "place": { "en": "Saratov, Russia · On-site", "ru": "Саратов, Россия · офис" },
+      "points": [
+        {
+          "en": "Functional testing of the Cinnober Trade Reporting Service; non-functional, performance and load testing of the MIT Exchange platform (FIX and MIT Native protocols).",
+          "ru": "Функциональное тестирование Cinnober Trade Reporting Service; нефункциональное и нагрузочное тестирование платформы MIT Exchange (протоколы FIX и MIT Native)."
+        },
+        {
+          "en": "End-to-end testing of FIX trading gateways, web interfaces and desktop applications, catching critical defects before production.",
+          "ru": "Сквозное тестирование торговых шлюзов FIX, веб-интерфейсов и десктопных приложений: критичные дефекты находились до выхода в продакшен."
+        },
+        {
+          "en": "Validated backend data with SQL (Oracle, MySQL) and wrote a Java module for test data generation.",
+          "ru": "Проверял целостность данных SQL-запросами (Oracle, MySQL); написал модуль генерации тестовых данных на Java."
+        }
+      ],
+      "tags": ["FIX", "SQL", "Java", "Jira"]
+    }
+  ],
+  "skills": [
+    {
+      "group": { "en": "Testing", "ru": "Тестирование" },
+      "items": [
+        { "en": "Test automation", "ru": "Автоматизация тестирования" },
+        { "en": "Performance and load testing", "ru": "Нагрузочное тестирование" },
+        { "en": "Stress testing", "ru": "Стресс-тестирование" },
+        { "en": "Non-functional testing", "ru": "Нефункциональное тестирование" },
+        { "en": "API testing", "ru": "Тестирование API" },
+        { "en": "Functional and regression testing", "ru": "Функциональное и регрессионное тестирование" },
+        { "en": "Test planning", "ru": "Тест-планирование" }
+      ]
+    },
+    {
+      "group": { "en": "Code", "ru": "Языки" },
+      "items": ["Python", "Go", "Bash", "SQL", "Java", "C#"]
+    },
+    {
+      "group": { "en": "Tools and infrastructure", "ru": "Инструменты и инфраструктура" },
+      "items": ["Linux", "Git", "GitLab", "Kubernetes", "OpenShift", "Postman", "JMeter", "Wireshark", "GraphQL", "Jira", "Confluence"]
+    },
+    {
+      "group": { "en": "Databases", "ru": "Базы данных" },
+      "items": ["Oracle", "PostgreSQL", "MySQL", "MS SQL"]
+    },
+    {
+      "group": { "en": "Leadership", "ru": "Управление" },
+      "items": [
+        { "en": "Team leadership", "ru": "Руководство командой" },
+        { "en": "Mentoring", "ru": "Наставничество" },
+        { "en": "Project management", "ru": "Управление проектами" },
+        "Scrum",
+        { "en": "Technical documentation", "ru": "Техническая документация" }
+      ]
+    },
+    {
+      "group": { "en": "Domain", "ru": "Предметная область" },
+      "items": [
+        { "en": "Exchange and trading platforms", "ru": "Биржевые и торговые платформы" },
+        { "en": "FIX and native trading protocols", "ru": "FIX и нативные торговые протоколы" },
+        { "en": "Post-trade and DLT", "ru": "Посттрейдинг и DLT" },
+        { "en": "Risk and surveillance systems", "ru": "Системы рисков и надзора" }
+      ]
+    }
+  ],
+  "recommendations_url": "https://www.linkedin.com/in/alexander-geraskin/details/recommendations/",
+  "recommendations": [
+    {
+      "author": "Timothy Boott",
+      "author_title": {
+        "en": "Capital Markets Project Manager, London Stock Exchange Group",
+        "ru": "Capital Markets Project Manager, London Stock Exchange Group"
+      },
+      "relation": { "en": "Client", "ru": "Клиент" },
+      "date": "2025-01",
+      "quote": {
+        "en": "Alexander is a great QA Manager, with strong attention to detail and flexibility to succeed under challenging project conditions. I worked with Alexander on capital markets projects at LSEG; his proactive approach to quality assurance and commitment to excellence help keep project deliveries compliant to requirements and on track.",
+        "ru": "Александр — отличный QA-менеджер: внимателен к деталям и достаточно гибок, чтобы добиваться результата в сложных проектных условиях. Я работал с ним над проектами для рынков капитала в LSEG; его проактивный подход к обеспечению качества и стремление к высокому результату помогают сдавать проекты в срок и в соответствии с требованиями."
+      }
+    },
+    {
+      "author": "Andrea Gianfreda",
+      "author_title": {
+        "en": "Performance Engineering Lead, SIX Digital Exchange",
+        "ru": "Performance Engineering Lead, SIX Digital Exchange"
+      },
+      "relation": { "en": "Client", "ru": "Клиент" },
+      "date": "2022-09",
+      "quote": {
+        "en": "A great trait, that I really appreciated, is that Alex — aside having a wise technical & industry expertise in exchange platforms, knowing deeply PaaS platforms, and developing solutions for the purpose — has the ability to lead team and customer relationships with great resolution, having a clear and clean communication style, being always kind and keen to help when required. It was a pleasure working with him and I definitely recommend him as an exemplary colleague and team lead.",
+        "ru": "Что я особенно ценю в Алексе: помимо глубокой технической и отраслевой экспертизы в биржевых платформах, отличного знания PaaS-платформ и умения разрабатывать под них решения, он уверенно ведёт и команду, и отношения с клиентом, общается ясно и по делу, всегда доброжелателен и готов помочь. Работать с ним было удовольствием, и я однозначно рекомендую его как образцового коллегу и тимлида."
+      }
+    }
+  ],
+  "education": [
+    {
+      "school": {
+        "en": "Saratov State Technical University",
+        "ru": "Саратовский государственный технический университет"
+      },
+      "degree": {
+        "en": "Master's degree, Computer Science and Computer Engineering",
+        "ru": "Магистр, информатика и вычислительная техника"
+      },
+      "start": "2017",
+      "end": "2019"
+    },
+    {
+      "school": {
+        "en": "Saratov State Technical University",
+        "ru": "Саратовский государственный технический университет"
+      },
+      "degree": {
+        "en": "Bachelor's degree, Information Security",
+        "ru": "Бакалавр, информационная безопасность"
+      },
+      "start": "2013",
+      "end": "2017"
+    }
+  ],
+  "languages": [
+    {
+      "name": { "en": "Russian", "ru": "Русский" },
+      "level": { "en": "native", "ru": "родной" }
+    },
+    {
+      "name": { "en": "English", "ru": "Английский" },
+      "level": { "en": "professional working proficiency", "ru": "профессиональный рабочий" }
+    }
+  ],
+  "volunteering": {
+    "en": "Blood donor at the blood donation centre in Saratov.",
+    "ru": "Донор крови в саратовском центре переливания."
+  },
+  "certificates": [
+    {
+      "name": "Programming with Google Go",
+      "issuer": "UC Irvine · Coursera",
+      "date": "2026-01",
+      "url": "https://www.coursera.org/account/accomplishments/specialization/certificate/JYDBVXWGO9E2"
+    },
+    {
+      "name": "Postman API Fundamentals Student Expert",
+      "issuer": "Postman",
+      "date": "2025-08",
+      "url": "https://api.badgr.io/public/assertions/-BgYl-8yQDu_icumJ689RQ"
+    },
+    {
+      "name": "SQL (Intermediate)",
+      "issuer": "HackerRank",
+      "date": "2025-08",
+      "url": "https://www.hackerrank.com/certificates/2b37a5f6d371"
+    },
+    {
+      "name": "SQL (Basic)",
+      "issuer": "HackerRank",
+      "date": "2025-07",
+      "url": "https://www.hackerrank.com/certificates/13e2ea81ee9b"
+    },
+    {
+      "name": "Project Management Foundations: Schedules",
+      "issuer": "LinkedIn Learning",
+      "date": "2024-01",
+      "url": "https://www.linkedin.com/learning/certificates/c544472d9e97366ffa6865f5754109433dd11a5a7da53e3ac3fb289fac0a3754/"
+    },
+    {
+      "name": "Advanced JMeter",
+      "issuer": "LinkedIn Learning",
+      "date": "2024-01",
+      "url": "https://www.linkedin.com/learning/certificates/f5d507969bcd78c177f9f779dd140fef45be83da7661a3bf0689101bc078499d/"
+    },
+    {
+      "name": "JMeter: Performance and Load Testing",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-11",
+      "url": "https://www.linkedin.com/learning/certificates/71c0775941434bd9dbfc31118d757692455eaf7f101b4b1ab5d273cfcce2b54e/"
+    },
+    {
+      "name": "How to Be a Positive Leader",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-06",
+      "url": "https://www.linkedin.com/learning/certificates/24e5c0fb1e2a542a8bc481df7c9355b0b7160501aa827ef8e6eace3ffd4862af/"
+    },
+    {
+      "name": "Scrum: Advanced",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-05",
+      "url": "https://www.linkedin.com/learning/certificates/c8ac90423c1a6fd646fe76e14a34263825c286b1c06c042290578523dd55f7cb/"
+    },
+    {
+      "name": "Project Management Foundations: Requirements",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-05",
+      "url": "https://www.linkedin.com/learning/certificates/f2ba2b31203c57536f4adc4d9b220c776e6e4d2841e900066f894e99e07be99c/"
+    },
+    {
+      "name": "Project Management Foundations: Ethics",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-05",
+      "url": "https://www.linkedin.com/learning/certificates/44ef5ec1ea65486140f23dad3db4859dc707c479980a8acad1d205d35c444745/"
+    },
+    {
+      "name": "Agile for Distributed Teams",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-04",
+      "url": "https://www.linkedin.com/learning/certificates/ba9574a443a003870e3acff8a20c18d5a8560133d036bb08fea7c5fb685da186/"
+    },
+    {
+      "name": "How to Fix Bad Agile",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-04",
+      "url": "https://www.linkedin.com/learning/certificates/60d2f1fde9cedb035d6acb185f75dbcbcadd6e1abc31aecedfbc7170829ddc67/"
+    },
+    {
+      "name": "Project Management Foundations",
+      "issuer": "LinkedIn Learning",
+      "date": "2023-04",
+      "url": "https://www.linkedin.com/learning/certificates/5732f803c552a413a8f3f75311f012b7e81634de49a64ba76c8cd93c73a56539/"
+    },
+    {
+      "name": "Cert Prep: Scrum Master",
+      "issuer": "LinkedIn Learning",
+      "date": "2022-12",
+      "url": "https://www.linkedin.com/learning/certificates/a66c1616d49b3b8d8ffe8bd48940751c490984868c1c20d6940d1d487a3a7d98/"
+    },
+    {
+      "name": "Scrum: The Basics",
+      "issuer": "LinkedIn Learning",
+      "date": "2022-12",
+      "url": "https://www.linkedin.com/learning/certificates/b12a69ae9e70e695369912b23189a93d4ac749a91093eba74224f68bcf37998b/"
+    },
+    {
+      "name": "What Is Scrum?",
+      "issuer": "LinkedIn Learning",
+      "date": "2022-12",
+      "url": "https://www.linkedin.com/learning/certificates/26a3d997d66b6a88c7a53ab92e427a43a9657b1b8e73226622675a0356954848/"
+    },
+    {
+      "name": "Agile with Atlassian Jira",
+      "issuer": "Coursera",
+      "date": "2022-11",
+      "url": "https://www.coursera.org/account/accomplishments/certificate/8FPDD6MM6YX2"
+    },
+    {
+      "name": "Python for Beginners",
+      "issuer": "Alison",
+      "date": "2022-10",
+      "url": "https://alison.com/certification/check/%242y%2410%24qJUzUtdJAWTHnNvwp4m1ROs21wSUrPNyuWbSLd2vv.CSEGPI1O9ai"
+    },
+    {
+      "name": "Corda Certified Developer",
+      "issuer": "R3",
+      "date": "2019-12",
+      "url": "https://www.youracclaim.com/badges/4a00bd3e-fec0-47f2-bc44-00adccbd5401/linked_in_profile"
+    }
+  ],
+  "publications": [
+    {
+      "title": {
+        "en": "Recommendations for protecting access points from Evil Twin attacks in wireless networks",
+        "ru": "Рекомендации по защите точек доступа от атак типа Evil Twin в беспроводных сетях"
+      },
+      "venue": {
+        "en": "Studencheskiy Vestnik journal",
+        "ru": "Журнал «Студенческий вестник»"
+      },
+      "date": "2019-04",
+      "url": "https://www.internauka.org/archive2/vestnik/15%2865_2%29.pdf"
+    },
+    {
+      "title": {
+        "en": "The problem of identifying Evil Twin attacks in 802.11 wireless networks",
+        "ru": "Проблема идентификации атак типа Evil Twin в беспроводных сетях 802.11"
+      },
+      "venue": {
+        "en": "Nauka Publishing House, Moscow · conference paper",
+        "ru": "Издательский дом «Наука», Москва · доклад на конференции"
+      },
+      "date": "2019-04",
+      "url": "https://www.elibrary.ru/item.asp?id=39141452"
+    },
+    {
+      "title": {
+        "en": "Development of a vulnerability scanner for web applications based on CMS systems",
+        "ru": "Разработка сканера уязвимостей для веб-приложений на базе CMS-систем"
+      },
+      "venue": {
+        "en": "Yuri Gagarin State Technical University of Saratov",
+        "ru": "СГТУ имени Гагарина Ю. А., Саратов"
+      },
+      "date": "2017",
+      "url": "https://www.elibrary.ru/item.asp?id=32703365"
+    }
+  ],
+  "projects": [
+    {
+      "name": "VK API automation",
+      "url": "https://github.com/pchars/vk_autosocial",
+      "stack": "Python · Pandas",
+      "description": {
+        "en": "A Python script that automates the routine work of a VK community administrator and charts community statistics with Pandas: member activity, likes and shares.",
+        "ru": "Python-скрипт, который автоматизирует рутину администратора сообщества ВКонтакте и строит на Pandas графики статистики: активность участников, лайки и репосты."
+      }
+    }
+  ]
+}
