@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="{{lang}}">
+<head>
+<meta charset="utf-8">
+<title>{{p.name}} — {{ui.resume.title_suffix}}</title>
+<meta name="author" content="{{p.name}}">
+<meta name="description" content="{{p.name}}, {{p.role}}">
+<style>
+  @page { size: A4; margin: 16mm 18mm; }
+  * { box-sizing: border-box; }
+  html { -webkit-print-color-adjust: exact; }
+  body { margin: 0; font: 10.5pt/1.45 Arial, Helvetica, sans-serif; color: #000; background: #fff; }
+  h1 { font-size: 20pt; line-height: 1.2; margin: 0 0 2pt; }
+  h2 { font-size: 12pt; line-height: 1.3; margin: 16pt 0 6pt; padding-bottom: 2pt; border-bottom: 1pt solid #000; text-transform: uppercase; letter-spacing: .04em; break-after: avoid; }
+  h3 { font-size: 11pt; line-height: 1.35; margin: 0; break-after: avoid; }
+  p { margin: 0; }
+  ul { margin: 3pt 0 3pt 0; padding-left: 16pt; }
+  li { margin: 0 0 2pt; }
+  a { color: #000; text-decoration: none; }
+  .role { font-size: 12pt; }
+  .entry { margin: 0 0 11pt; break-inside: avoid-page; }
+  .entry--short { margin-bottom: 5pt; }
+  .entry:last-child { margin-bottom: 0; }
+  .muted { color: #333; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>{{p.name}}</h1>
+  <p class="role">{{p.role}}</p>
+</header>
+
+<section>
+  <h2>{{ui.resume.contacts}}</h2>
+  <p>{{ui.resume.location}}: {{p.location}}</p>
+  <p>{{ui.resume.email}}: {{p.contacts.email}}</p>
+  <p>LinkedIn: {{p.contacts.linkedin}}</p>
+  <p>GitHub: {{p.contacts.github}}</p>
+  {{#p.contacts.telegram}}
+  <p>Telegram: {{p.contacts.telegram}}</p>
+  {{/p.contacts.telegram}}
+</section>
+
+<section>
+  <h2>{{ui.resume.summary}}</h2>
+  <p>{{p.intro}}</p>
+</section>
+
+<section>
+  <h2>{{ui.resume.experience}}</h2>
+  {{#p.experience}}
+  <div class="entry">
+    <h3>{{title}}</h3>
+    <p>{{company}}</p>
+    <p>{{location}}</p>
+    <p>{{period}}</p>
+    {{#has_points}}
+    <ul>
+      {{#points}}
+      <li>{{.}}</li>
+      {{/points}}
+    </ul>
+    {{/has_points}}
+    {{#has_tags}}
+    <p>{{ui.resume.technologies}}: {{tags_text}}</p>
+    {{/has_tags}}
+  </div>
+  {{/p.experience}}
+</section>
+
+<section>
+  <h2>{{ui.resume.skills}}</h2>
+  {{#p.skills}}
+  <p>{{group}}: {{items_text}}</p>
+  {{/p.skills}}
+</section>
+
+<section>
+  <h2>{{ui.resume.education}}</h2>
+  {{#p.education}}
+  <div class="entry">
+    <h3>{{school}}</h3>
+    <p>{{degree}}</p>
+    <p>{{period}}</p>
+  </div>
+  {{/p.education}}
+</section>
+
+<section>
+  <h2>{{ui.resume.languages}}</h2>
+  {{#p.languages}}
+  <p>{{name}}: {{level}}</p>
+  {{/p.languages}}
+</section>
+
+<section>
+  <h2>{{ui.resume.publications}}</h2>
+  {{#p.publications}}
+  <div class="entry">
+    <h3>{{title}}</h3>
+    <p>{{venue}}</p>
+    <p>{{date_long}}</p>
+  </div>
+  {{/p.publications}}
+</section>
+
+<section>
+  <h2>{{ui.resume.projects}}</h2>
+  {{#p.projects}}
+  <div class="entry">
+    <h3>{{name}}</h3>
+    <p>{{description}}</p>
+    <p>{{ui.resume.technologies}}: {{stack}}</p>
+    <p>{{url}}</p>
+  </div>
+  {{/p.projects}}
+</section>
+
+<section>
+  <h2>{{ui.resume.volunteering}}</h2>
+  <p>{{p.volunteering}}</p>
+</section>
+
+<section>
+  <h2>{{ui.resume.certificates}}</h2>
+  {{#p.certificates}}
+  <div class="entry entry--short">
+    <h3>{{name}}</h3>
+    <p>{{issuer}}</p>
+    <p>{{date_long}}</p>
+  </div>
+  {{/p.certificates}}
+</section>
+
+</body>
+</html>

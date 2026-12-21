@@ -365,15 +365,6 @@ h3 {
   color: var(--muted);
 }
 
-/* The print button needs JavaScript, so it only shows up when the script ran. */
-[data-print] {
-  display: none;
-}
-
-.js [data-print] {
-  display: inline-flex;
-}
-
 .stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));

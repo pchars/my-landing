@@ -34,7 +34,7 @@
     "at": { "en": "at", "ru": "в" },
     "photo_alt": { "en": "Portrait of Alexander Geraskin", "ru": "Портрет Александра Гераськина" },
     "email_cta": { "en": "Write to me", "ru": "Написать мне" },
-    "print_cta": { "en": "Save as PDF", "ru": "Сохранить в PDF" },
+    "pdf_cta": { "en": "Download CV (PDF)", "ru": "Скачать резюме (PDF)" },
     "stats_label": { "en": "Key numbers", "ru": "Ключевые цифры" }
   },
   "experience": {
@@ -95,6 +95,23 @@
   "footer": {
     "top": { "en": "Back to top", "ru": "Наверх" },
     "source": { "en": "Source on GitHub", "ru": "Исходники на GitHub" }
+  },
+  "resume": {
+    "title_suffix": { "en": "Resume", "ru": "Резюме" },
+    "contacts": { "en": "Contacts", "ru": "Контакты" },
+    "location": { "en": "Location", "ru": "Местоположение" },
+    "email": { "en": "Email", "ru": "Email" },
+    "summary": { "en": "Summary", "ru": "О себе" },
+    "experience": { "en": "Work experience", "ru": "Опыт работы" },
+    "present": { "en": "Present", "ru": "по настоящее время" },
+    "technologies": { "en": "Technologies", "ru": "Технологии" },
+    "skills": { "en": "Skills", "ru": "Ключевые навыки" },
+    "education": { "en": "Education", "ru": "Образование" },
+    "languages": { "en": "Languages", "ru": "Знание языков" },
+    "certificates": { "en": "Certificates", "ru": "Сертификаты" },
+    "publications": { "en": "Publications", "ru": "Публикации" },
+    "projects": { "en": "Projects", "ru": "Проекты" },
+    "volunteering": { "en": "Volunteering", "ru": "Волонтёрство" }
   },
   "not_found": {
     "title": "Page not found — Alexander Geraskin",
