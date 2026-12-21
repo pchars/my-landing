@@ -1,4 +1,5 @@
 # Response headers for Cloudflare Pages and Netlify (both read this file).
+# Apache hosting reads .htaccess next to this file instead; keep the two in sync.
 # On another server, send the same headers from its own config: see README.
 
 /*
