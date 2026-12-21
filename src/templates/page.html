@@ -71,10 +71,10 @@
         <p class="print-only">{{p.contacts.email}} · {{p.contacts.linkedin_label}} · {{p.contacts.github_label}}{{#p.contacts.telegram}} · {{p.contacts.telegram_label}}{{/p.contacts.telegram}}</p>
         <div class="actions">
           <a class="btn btn--primary" href="mailto:{{p.contacts.email}}">{{ui.hero.email_cta}}</a>
-          <a class="btn" href="{{p.contacts.linkedin}}" rel="me noopener">{{ui.contact.linkedin}}</a>
-          <a class="btn" href="{{p.contacts.github}}" rel="me noopener">{{ui.contact.github}}</a>
+          <a class="btn" href="{{p.contacts.linkedin}}" target="_blank" rel="me noopener">{{ui.contact.linkedin}}</a>
+          <a class="btn" href="{{p.contacts.github}}" target="_blank" rel="me noopener">{{ui.contact.github}}</a>
           {{#p.contacts.telegram}}
-          <a class="btn" href="{{p.contacts.telegram}}" rel="me noopener">{{ui.contact.telegram}}</a>
+          <a class="btn" href="{{p.contacts.telegram}}" target="_blank" rel="me noopener">{{ui.contact.telegram}}</a>
           {{/p.contacts.telegram}}
           <a class="btn btn--quiet" href="{{cv_url}}" download>{{ui.hero.pdf_cta}}</a>
         </div>
@@ -163,7 +163,7 @@
         </figure>
         {{/p.recommendations}}
       </div>
-      <p class="note">{{ui.recommendations.note}} <a href="{{p.recommendations_url}}" rel="noopener">{{ui.recommendations.source}}</a></p>
+      <p class="note">{{ui.recommendations.note}} <a href="{{p.recommendations_url}}" target="_blank" rel="noopener">{{ui.recommendations.source}}</a></p>
     </section>
 
     <section class="section wrap" id="education">
@@ -201,7 +201,7 @@
       <ul class="certs">
         {{#p.certificates}}
         <li>
-          <a class="cert" href="{{url}}" rel="noopener">
+          <a class="cert" href="{{url}}" target="_blank" rel="noopener">
             <span class="cert__name">{{name}}</span>
             <span class="cert__issuer">{{issuer}}</span>
             <time class="cert__date" datetime="{{date}}">{{date_label}}</time>
@@ -220,7 +220,7 @@
         <ul class="papers">
           {{#p.publications}}
           <li class="paper">
-            <a href="{{url}}" rel="noopener">{{title}}</a>
+            <a href="{{url}}" target="_blank" rel="noopener">{{title}}</a>
             <p>{{venue}} · <time datetime="{{date}}">{{date_label}}</time></p>
           </li>
           {{/p.publications}}
@@ -228,7 +228,7 @@
         <div class="extras">
           <h3>{{ui.publications.project}}</h3>
           {{#p.projects}}
-          <p><a href="{{url}}" rel="noopener"><strong>{{name}}</strong></a> · {{stack}}</p>
+          <p><a href="{{url}}" target="_blank" rel="noopener"><strong>{{name}}</strong></a> · {{stack}}</p>
           <p>{{description}}</p>
           {{/p.projects}}
         </div>
@@ -247,22 +247,22 @@
         </li>
         <li>
           <span class="links__label">{{ui.contact.linkedin}}</span>
-          <a href="{{p.contacts.linkedin}}" rel="me noopener">{{p.contacts.linkedin_label}}</a>
+          <a href="{{p.contacts.linkedin}}" target="_blank" rel="me noopener">{{p.contacts.linkedin_label}}</a>
         </li>
         <li>
           <span class="links__label">{{ui.contact.github}}</span>
-          <a href="{{p.contacts.github}}" rel="me noopener">{{p.contacts.github_label}}</a>
+          <a href="{{p.contacts.github}}" target="_blank" rel="me noopener">{{p.contacts.github_label}}</a>
         </li>
         {{#p.contacts.telegram}}
         <li>
           <span class="links__label">{{ui.contact.telegram}}</span>
-          <a href="{{p.contacts.telegram}}" rel="me noopener">{{p.contacts.telegram_label}}</a>
+          <a href="{{p.contacts.telegram}}" target="_blank" rel="me noopener">{{p.contacts.telegram_label}}</a>
         </li>
         {{/p.contacts.telegram}}
       </ul>
       <div class="colophon">
         <p>© {{year}} {{p.name}}</p>
-        <p><a href="{{p.repo_url}}" rel="noopener">{{ui.footer.source}}</a> · <a href="#main">{{ui.footer.top}}</a></p>
+        <p><a href="{{p.repo_url}}" target="_blank" rel="noopener">{{ui.footer.source}}</a> · <a href="#main">{{ui.footer.top}}</a></p>
       </div>
     </div>
   </footer>
