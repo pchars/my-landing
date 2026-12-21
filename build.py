@@ -318,6 +318,8 @@ def page_context(profile_all: dict, ui_all: dict, site_url: str, lang: str) -> d
         job["has_points"] = bool(job["points"])
     for item in profile["certificates"] + profile["publications"] + profile["recommendations"]:
         item["date_label"] = format_date(item["date"], lang)
+    for group in profile["skills"]:
+        group["items_text"] = " · ".join(group["items"])
 
     return {
         "lang": lang,

@@ -130,18 +130,14 @@
         <h2>{{ui.skills.heading}}</h2>
         <p class="lead">{{ui.skills.lead}}</p>
       </header>
-      <div class="skills">
+      <dl class="skillrows">
         {{#p.skills}}
-        <div class="skillset reveal">
-          <h3>{{group}}</h3>
-          <ul class="chips">
-            {{#items}}
-            <li>{{.}}</li>
-            {{/items}}
-          </ul>
+        <div class="skillrow">
+          <dt>{{group}}</dt>
+          <dd>{{items_text}}</dd>
         </div>
         {{/p.skills}}
-      </div>
+      </dl>
     </section>
 
     <section class="section wrap" id="recommendations">
@@ -262,7 +258,7 @@
       </ul>
       <div class="colophon">
         <p>© {{year}} {{p.name}}</p>
-        <p><a href="{{p.repo_url}}" target="_blank" rel="noopener">{{ui.footer.source}}</a> · <a href="#main">{{ui.footer.top}}</a></p>
+        <p><a href="#main">{{ui.footer.top}}</a></p>
       </div>
     </div>
   </footer>

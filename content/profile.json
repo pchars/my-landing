@@ -8,12 +8,12 @@
   "location": { "en": "Serbia", "ru": "Сербия" },
   "country_code": "RS",
   "tagline": {
-    "en": "I make sure financial systems hold up under pressure.",
-    "ru": "Слежу за тем, чтобы финансовые системы выдерживали нагрузку."
+    "en": "I run QA for financial systems: strategy, people and delivery.",
+    "ru": "Управляю QA в финансовых системах: стратегия, люди и результат."
   },
   "intro": {
-    "en": "Today I automate testing at Banco Plata. Before that I spent eight years at Exactpro testing exchange, trading and post-trade platforms, growing from junior engineer to leading QA teams of up to 12 people.",
-    "ru": "Сейчас автоматизирую тестирование в Banco Plata. До этого восемь лет в Exactpro тестировал биржевые, торговые и посттрейдинговые платформы и прошёл путь от младшего инженера до руководителя QA-команд до 12 человек."
+    "en": "Eight years at Exactpro on exchange, trading and post-trade platforms took me from junior engineer to QA Team Lead and Project Manager. I ran projects through the full testing lifecycle, set scope, test strategy and resourcing, reported risks to clients and product management, and built and mentored teams of up to 12 people. Today I work at Banco Plata.",
+    "ru": "Восемь лет в Exactpro на биржевых, торговых и посттрейдинговых платформах привели меня от младшего инженера до QA Team Lead и Project Manager. Я вёл проекты через весь цикл тестирования, определял объём работ, тест-стратегию и ресурсы, докладывал о рисках клиентам и продуктовому менеджменту, собирал команды до 12 человек и растил в них людей. Сейчас работаю в Banco Plata."
   },
   "contacts": {
     "email": "alexander.geraskin@gmail.com",
@@ -24,7 +24,6 @@
     "telegram": "https://t.me/alexander_geraskin",
     "telegram_label": "@alexander_geraskin"
   },
-  "repo_url": "https://github.com/pchars/my-landing",
   "stats": [
     {
       "value": "2017",
@@ -35,12 +34,12 @@
       "label": { "en": "people in the largest team I led", "ru": "человек в самой большой команде" }
     },
     {
-      "value": { "en": "3,000+", "ru": "3000+" },
-      "label": { "en": "test cases in one release suite", "ru": "тест-кейсов в одном релизном наборе" }
+      "value": "3+",
+      "label": { "en": "years leading QA teams and projects", "ru": "года руководства QA-командами и проектами" }
     },
     {
-      "value": { "en": "3 h → 45 min", "ru": "3 ч → 45 мин" },
-      "label": { "en": "test environment setup after automation", "ru": "подготовка окружения после автоматизации" }
+      "value": "30%",
+      "label": { "en": "shorter onboarding for new team members", "ru": "короче онбординг новых людей в команде" }
     }
   ],
   "experience": [
@@ -182,6 +181,19 @@
   ],
   "skills": [
     {
+      "group": { "en": "Management", "ru": "Управление" },
+      "items": [
+        { "en": "Team and project management", "ru": "Управление командой и проектами" },
+        { "en": "Test strategy and planning", "ru": "Тест-стратегия и планирование" },
+        { "en": "Resource planning", "ru": "Планирование ресурсов" },
+        { "en": "Client and stakeholder reporting", "ru": "Отчётность перед клиентами и стейкхолдерами" },
+        { "en": "Release decision support", "ru": "Поддержка решений о релизах" },
+        { "en": "Mentoring and onboarding", "ru": "Наставничество и онбординг" },
+        "Scrum",
+        { "en": "Technical documentation", "ru": "Техническая документация" }
+      ]
+    },
+    {
       "group": { "en": "Testing", "ru": "Тестирование" },
       "items": [
         { "en": "Test automation", "ru": "Автоматизация тестирования" },
@@ -204,16 +216,6 @@
     {
       "group": { "en": "Databases", "ru": "Базы данных" },
       "items": ["Oracle", "PostgreSQL", "MySQL", "MS SQL"]
-    },
-    {
-      "group": { "en": "Leadership", "ru": "Управление" },
-      "items": [
-        { "en": "Team leadership", "ru": "Руководство командой" },
-        { "en": "Mentoring", "ru": "Наставничество" },
-        { "en": "Project management", "ru": "Управление проектами" },
-        "Scrum",
-        { "en": "Technical documentation", "ru": "Техническая документация" }
-      ]
     },
     {
       "group": { "en": "Domain", "ru": "Предметная область" },

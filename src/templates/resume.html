@@ -19,7 +19,7 @@
   a { color: #000; text-decoration: none; }
   .role { font-size: 12pt; }
   .entry { margin: 0 0 11pt; break-inside: avoid-page; }
-  .entry--short { margin-bottom: 5pt; }
+  .cert { margin: 0 0 3pt; font-size: 9.5pt; line-height: 1.35; break-inside: avoid; }
   .entry:last-child { margin-bottom: 0; }
   .muted { color: #333; }
 </style>
@@ -125,11 +125,7 @@
 <section>
   <h2>{{ui.resume.certificates}}</h2>
   {{#p.certificates}}
-  <div class="entry entry--short">
-    <h3>{{name}}</h3>
-    <p>{{issuer}}</p>
-    <p>{{date_long}}</p>
-  </div>
+  <p class="cert">{{name}} — {{issuer}} — {{date_long}}</p>
   {{/p.certificates}}
 </section>
 

@@ -5,8 +5,8 @@
       "ru": "Александр Гераськин — QA-инженер по автоматизации, финтех"
     },
     "description": {
-      "en": "QA Automation Engineer at Banco Plata. Since 2017 I test exchange, trading and banking platforms: test automation, performance testing, QA team leadership.",
-      "ru": "QA Automation Engineer в Banco Plata. С 2017 года тестирую биржевые, торговые и банковские платформы: автоматизация, нагрузочные тесты, руководство QA."
+      "en": "QA Automation Engineer at Banco Plata. Since 2017 in fintech QA: QA Team Lead and Project Manager for exchange and trading platforms, teams of up to 12.",
+      "ru": "QA Automation Engineer в Banco Plata. С 2017 года в финтех-QA: QA Team Lead и Project Manager на биржевых и торговых платформах, команды до 12 человек."
     },
     "og_image_alt": {
       "en": "Alexander Geraskin, QA Automation Engineer",
@@ -93,8 +93,7 @@
     "telegram": "Telegram"
   },
   "footer": {
-    "top": { "en": "Back to top", "ru": "Наверх" },
-    "source": { "en": "Source on GitHub", "ru": "Исходники на GitHub" }
+    "top": { "en": "Back to top", "ru": "Наверх" }
   },
   "resume": {
     "title_suffix": { "en": "Resume", "ru": "Резюме" },
